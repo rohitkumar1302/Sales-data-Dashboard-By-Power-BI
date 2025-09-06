@@ -1,0 +1,13 @@
+Amount,Category,Order ID,PaymentMode,Profit,Quantity,Sub-Category
+18116.26,Electronics,ORD001,Debit Card,27754.76,10,Shirt
+13789.59,Electronics,ORD002,Debit Card,16817.75,14,Mobile
+10500.79,Electronics,ORD003,Debit Card,5615.08,18,Shirt
+19985.19,Clothing,ORD004,Cash,23953.0,9,Mobile
+15383.48,Grocery,ORD005,Net Banking,12351.2,18,Rice Bag
+7478.04,Electronics,ORD006,UPI,19120.3,11,Rice Bag
+5275.73,Furniture,ORD007,Cash,9581.36,15,Sofa
+11920.44,Furniture,ORD008,Cash,22870.02,5,Mobile
+17018.7,Electronics,ORD009,Cash,12489.32,8,Rice Bag
+8357.58,Furniture,ORD010,Net Banking,25089.06,4,Rice Bag
+7732.15,Furniture,ORD011,Cash,9229.16,19,Shoes
+14625.86,Furniture,ORD012,Debit Card,29853.57,16,Rice Bag

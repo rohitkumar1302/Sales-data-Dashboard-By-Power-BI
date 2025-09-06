@@ -1,0 +1,13 @@
+City,CustomerName,Order Date,Year,Quarter,Month,Day,Order ID,State
+Bangalore,Sneha,2024-01-27,2024,1,January,27,ORD001,West Bengal
+Bangalore,Sneha,2024-02-14,2024,1,February,14,ORD002,Tamil Nadu
+Chennai,Amit,2024-03-01,2024,1,March,1,ORD003,West Bengal
+Kolkata,Priya,2024-04-07,2024,2,April,7,ORD004,West Bengal
+Chennai,Sneha,2024-05-06,2024,2,May,6,ORD005,Delhi
+Delhi,Priya,2024-06-13,2024,2,June,13,ORD006,Maharashtra
+Chennai,Sneha,2024-07-08,2024,3,July,8,ORD007,Delhi
+Chennai,Priya,2024-08-26,2024,3,August,26,ORD008,Delhi
+Delhi,Rohit,2024-09-06,2024,3,September,6,ORD009,Maharashtra
+Chennai,Priya,2024-10-15,2024,4,October,15,ORD010,Tamil Nadu
+Kolkata,Sneha,2024-11-22,2024,4,November,22,ORD011,Tamil Nadu
+Bangalore,Vikram,2024-12-16,2024,4,December,16,ORD012,Maharashtra
